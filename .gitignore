@@ -1,0 +1,16 @@
+/.gradle/
+/build/
+/app/build/
+/local.properties
+/secrets/
+*.jks
+*.keystore
+.idea/
+*.iml
+.DS_Store
+/captures/
+*.apk
+!artifacts/*.apk
+/artifacts/*.apk
+/artifacts/*.zip
+/artifacts/*.sha256
