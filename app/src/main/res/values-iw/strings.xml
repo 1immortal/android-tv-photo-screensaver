@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">שומר מסך תמונות</string>
+    <string name="dream_label">קרוסלת תמונות</string>
+    <string name="main_title">שומר מסך תמונות</string>
+    <string name="main_subtitle">תמונות מקומיות כשומר מסך DreamService לטלוויזיית אנדרואיד</string>
+    <string name="open_settings">הגדרות</string>
+    <string name="preview_slideshow">תצוגה מקדימה</string>
+    <string name="set_as_screensaver">פתיחת הגדרות שומר המסך במערכת</string>
+    <string name="settings_title">הגדרות</string>
+    <string name="source_section">מקור תמונות</string>
+    <string name="import_photos">ייבוא תמונות לאחסון האפליקציה</string>
+    <string name="pick_folder_saf">בחירת תיקייה (USB / אחסון דרך SAF)</string>
+    <string name="clear_saf">ביטול הרשאת תיקייה</string>
+    <string name="clear_internal">מחיקת תמונות מיובאות</string>
+    <string name="http_section">רשימת HTTP אופציונלית (כתובת מפורשת)</string>
+    <string name="http_hint">הדביקו כתובת HTTPS אחת שמחזירה רשימת כתובות תמונה (שורה לכל כתובת) או מערך JSON. אין סריקת רשת.</string>
+    <string name="http_url_label">כתובת מניפסט</string>
+    <string name="save_http">שמירת כתובת HTTP</string>
+    <string name="clear_http">מחיקת רשימת HTTP</string>
+    <string name="slideshow_section">מצגת</string>
+    <string name="interval_label">שניות לתמונה</string>
+    <string name="shuffle">ערבוב</string>
+    <string name="scale_fit">התאמה (מסגרת)</string>
+    <string name="scale_crop">חיתוך (מילוי)</string>
+    <string name="language_section">שפה</string>
+    <string name="lang_system">מערכת</string>
+    <string name="lang_he">עברית</string>
+    <string name="lang_en">אנגלית</string>
+    <string name="google_section">Google Photos</string>
+    <string name="google_unavailable_title">לא זמין באפליקציה זו</string>
+    <string name="google_unavailable_body">אפליקציות צד־שלישי לא יכולות לסנכרן בשידור חי אלבום Google Photos קיים אחרי שינויי ה־API ממרץ 2025. לאלבומים חיים השתמשו ב־Ambient Mode המובנה → Google Photos. ייבוא Picker חד־פעמי דורש רישום OAuth מלווה (לא הוגדר).</string>
+    <string name="status_photos">תמונות מוכנות: %1$d</string>
+    <string name="status_no_source">אין תמונות — ייבאו קבצים או בחרו תיקייה</string>
+    <string name="status_permission_lost">הרשאת התיקייה בוטלה או שה־USB נותק</string>
+    <string name="status_http_error">לא ניתן לטעון את רשימת ה־HTTP</string>
+    <string name="dream_no_source">לא הוגדרו תמונות</string>
+    <string name="dream_error">לא ניתן לטעון את התמונה</string>
+    <string name="saf_unavailable">בטלוויזיה זו אין בוחר מסמכים. השתמשו בייבוא תמונות (העתקה לאחסון האפליקציה) או בכתובת HTTP מפורשת.</string>
+    <string name="imported_ok">יובאו %1$d תמונות</string>
+    <string name="saved">נשמר</string>
+    <string name="system_dream_fallback">לא ניתן לפתוח אוטומטית את הגדרות שומר המסך. ב־Google TV נסו: הגדרות → מערכת → Ambient mode. ב־TCL בחירת Dream צד־שלישי עלולה לדרוש הגדרה ידנית/ADB ואינה מובטחת בממשק.</string>
+    <string name="back">חזרה</string>
+    <string name="apply">החלה</string>
+</resources>

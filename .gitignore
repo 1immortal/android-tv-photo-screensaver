@@ -14,3 +14,4 @@
 /artifacts/*.apk
 /artifacts/*.zip
 /artifacts/*.sha256
+/artifacts/*.tar.gz
