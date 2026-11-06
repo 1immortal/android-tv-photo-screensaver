@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Photo Screensaver</string>
+    <string name="dream_label">Photo carousel</string>
+    <string name="main_title">Photo Screensaver</string>
+    <string name="main_subtitle">Local photos as an Android TV DreamService screensaver</string>
+    <string name="open_settings">Settings</string>
+    <string name="preview_slideshow">Preview slideshow</string>
+    <string name="set_as_screensaver">Open system screensaver settings</string>
+    <string name="settings_title">Settings</string>
+    <string name="source_section">Photo source</string>
+    <string name="import_photos">Import photos into app storage</string>
+    <string name="pick_folder_saf">Pick folder (USB / storage via SAF)</string>
+    <string name="clear_saf">Clear folder permission</string>
+    <string name="clear_internal">Clear imported photos</string>
+    <string name="http_section">Optional HTTP list (explicit URL)</string>
+    <string name="http_hint">Paste one HTTPS URL that returns newline-separated image URLs or a JSON string array. No network scan.</string>
+    <string name="http_url_label">Manifest URL</string>
+    <string name="save_http">Save HTTP list URL</string>
+    <string name="clear_http">Clear HTTP list</string>
+    <string name="slideshow_section">Slideshow</string>
+    <string name="interval_label">Seconds per photo</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="scale_fit">Fit (letterbox)</string>
+    <string name="scale_crop">Crop (fill)</string>
+    <string name="language_section">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_he">Hebrew</string>
+    <string name="lang_en">English</string>
+    <string name="google_section">Google Photos</string>
+    <string name="google_unavailable_title">Not available in this app</string>
+    <string name="google_unavailable_body">Third-party apps cannot live-sync an existing Google Photos album after the March 2025 API changes. For live albums use the TV built-in Ambient Mode → Google Photos. A one-shot Picker import needs companion OAuth client registration (not configured).</string>
+    <string name="status_photos">Photos ready: %1$d</string>
+    <string name="status_no_source">No photos yet — import files or pick a folder</string>
+    <string name="status_permission_lost">Folder permission was revoked or the USB was removed</string>
+    <string name="status_http_error">Could not load HTTP list</string>
+    <string name="dream_no_source">No photos configured</string>
+    <string name="dream_error">Could not load this photo</string>
+    <string name="saf_unavailable">This TV has no document picker. Use Import photos (copies into app storage) or an explicit HTTP list URL.</string>
+    <string name="imported_ok">Imported %1$d photos</string>
+    <string name="saved">Saved</string>
+    <string name="system_dream_fallback">Could not open screensaver settings automatically. On Google TV try Settings → System → Ambient mode. Selecting a third-party Dream may require manual/ADB steps on TCL and is not guaranteed in the UI.</string>
+    <string name="back">Back</string>
+    <string name="apply">Apply</string>
+</resources>
